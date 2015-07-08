@@ -49,3 +49,9 @@ true
 **Description**:
 This decides whether or not to cache static objects (such as CSS, HTML and alike)
 
+##mysql-enabled
+**Default**:
+false
+
+**Description**:
+Set this to true to enable the MySQL configuration, then use `config/mysql.yml` to configure the connection

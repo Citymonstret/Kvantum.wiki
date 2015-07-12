@@ -4,6 +4,9 @@ IntellectualServer is our own handcrafted webserver, written entirely in Java. I
 
 IntellectualServer is made to support both static and dynamic content, with built in caching and back-end speed optimization, we are proud to present what we think is the new generation of Java web development. 
 
+## Demo
+A demo can be found at http://server.intellectualsites.com/
+
 ## System Requirements
 ### Minimum
 - **OS:** Any OS that supports the Java virtual machine

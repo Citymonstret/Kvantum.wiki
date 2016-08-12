@@ -1,1 +1,0 @@
-IntellectualServer is proudly developed by **[IntellectualSites](https://intellectualsites.com)**

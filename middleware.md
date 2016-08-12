@@ -1,0 +1,38 @@
+Middleware is a class responsible for filtering out, and acting on requests, before they are handled by the appropriate views. They can be used to redirect non-authenticated users, or make sure that a requested user exists in a database.
+
+Middleware is lined up in a sort of chain, by using a special queue. If a middleware breaks the que, the request is not served by the view ( Middleware can redirect requests to other views without continuing the chain ).
+
+# Creation
+You just have to extend `com.plotsquared.iserver.views.requesthandler.Middleware`
+Your class must have a public no-args constructor.
+
+```java
+public class ExampleMiddleware extends Middleware
+{
+
+   @Override
+   public void handle(Request request, MiddlewareQueue queue)
+   {
+      if ( Foo.bar( request) )
+      {
+         // Here we choose to break the chain, and redirect to another view
+         request.internalRedirect( "other/path" );
+      } else 
+      {  
+         // This passes the request to the rest of the middleware chain
+         queue.handle( request );
+      }
+   }
+}
+```
+
+# Registration
+You can register your Middleware class to a RequestHandler (such as SimpleRequestHandler or View) by doing:
+```java
+requestHandler.getMiddlewareQueuePopulator().add( ExampleMiddleware.class );
+```
+
+Or add it to your `@ViewMatcher` like this:
+```java
+@ViewMatcher(filter = "user/<username>", cache = false, name = "User", middlewares = { UserMiddleware.class } )
+```

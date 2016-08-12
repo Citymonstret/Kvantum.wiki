@@ -1,7 +1,7 @@
 #Navigation
 ##Misc
 * [Filters](https://github.com/Sauilitired/IntellectualServer/wiki/filters)
-* [Middleware](https://github.com/Sauilitired/IntellectualServer/wiki/filters)
+* [Middleware](https://github.com/Sauilitired/IntellectualServer/wiki/middleware)
 
 ##Configuration
 Files can be found in `.iserver/config`

@@ -36,3 +36,8 @@ Or add it to your `@ViewMatcher` like this:
 ```java
 @ViewMatcher(filter = "user/<username>", cache = false, name = "User", middlewares = { UserMiddleware.class } )
 ```
+
+# Example(s)
+[**AuthenticationRequiredMiddleware**](https://github.com/IntellectualSites/IntellectualServer/blob/master/src/main/java/com/plotsquared/iserver/views/requesthandler/AuthenticationRequiredMiddleware.java)
+
+[**Example of request filtering**](https://github.com/IntellectualSites/IntellectualServer/blob/master/example/Embedded/src/main/java/com/plotsquared/iserver/example/APITest.java#L58)

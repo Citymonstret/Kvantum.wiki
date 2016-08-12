@@ -8,7 +8,7 @@ IntellectualServer is made to support both static and dynamic content, with buil
 ### Minimum
 - **OS:** Any OS that supports the Java virtual machine
 - **RAM:** 128MB RAM allocated to the runtime
-- **Java Version:** Java 1.7+
+- **Java Version:** Java 1.8+
 
 ### Recommended
 - **OS:** Debian based OS (Such as Ubuntu) | Windows 7 and up

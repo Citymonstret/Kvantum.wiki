@@ -8,5 +8,8 @@ Files can be found in `.iserver/config`
 * [server.yml](https://github.com/Sauilitired/IntellectualServer/wiki/config-server.yml)
 * [~~views.yml~~](https://github.com/Sauilitired/IntellectualServer/wiki/config-views.yml)
 
+##Views
+* [Standard](https://github.com/Sauilitired/IntellectualServer/wiki/view-std.yml)
+
 ##Development
 [Create a view](https://github.com/Sauilitired/IntellectualServer/wiki/Creating-a-view)

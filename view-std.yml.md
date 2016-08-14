@@ -15,6 +15,17 @@ The default file extension that the server will search for. If this isn't set, i
 ## folder
 The folder the server will look for files in. Will default to `std/`
 
+# Filter Layout
+## file
+**Required:** true
+
+**Description:** file name
+
+## extension
+**Required:** false
+
+**Description:** file extension
+
 # Example setup
 ```yml
 views:

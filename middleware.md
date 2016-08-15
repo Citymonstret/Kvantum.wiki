@@ -37,6 +37,38 @@ Or add it to your `@ViewMatcher` like this:
 @ViewMatcher(filter = "user/<username>", cache = false, name = "User", middlewares = { UserMiddleware.class } )
 ```
 
+# Redirects
+Middlewares can redirect a request to another view
+```java
+@Override
+public void handle(final Request request, final MiddleWareQueue queue)
+{
+  request.internalRedirect("net/request/query");
+}
+```
+
+# Change response generator
+RequestHandlers has a special system called `Alternate outcomes`, which means that they can specify other methods than the ordinary handling methods. Your Middleware can tell IntellectualServer to use one of those methods.
+```java
+// Inside your RequestHandler constructor
+registerAlternateOutcome( "identifier", "methodName" );
+
+// Method declaration
+public void methodName(Request request, Response response)
+{
+  // Handle the request
+}
+
+// Your Middleware
+@Override
+public void handle(Request request, MiddlewareQueue queue)
+{
+  request.useAlternateOutcome( "methodName" );
+  queue.handle( request );
+}
+
+```
+
 # Example(s)
 [**AuthenticationRequiredMiddleware**](https://github.com/IntellectualSites/IntellectualServer/blob/master/src/main/java/com/plotsquared/iserver/views/requesthandler/AuthenticationRequiredMiddleware.java)
 

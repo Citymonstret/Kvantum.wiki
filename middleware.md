@@ -41,9 +41,9 @@ Or add it to your `@ViewMatcher` like this:
 Middlewares can redirect a request to another view
 ```java
 @Override
-public void handle(final Request request, final MiddleWareQueue queue)
+public void handle(final Request request, final MiddlewareQueue queue)
 {
-  request.internalRedirect("net/request/query");
+  request.internalRedirect("new/request/query");
 }
 ```
 

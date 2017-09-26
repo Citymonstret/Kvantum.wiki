@@ -55,5 +55,6 @@ public class HelloWorld
 
 }
 ```
+[Link to source file](https://github.com/IntellectualSites/IntellectualServer/blob/master/examples/HelloWorld.java)
 
 This is just one of the methods you can use to generate a response via code. There is also an annotation-based system, and a OOP approach if that's more your style. We have tried to make the whole system as unlimited as possible, to suit every programmer and their preferred coding styles.   

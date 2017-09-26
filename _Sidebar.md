@@ -1,5 +1,7 @@
 # Navigation
 
+* [Home](https://github.com/IntellectualSites/IntellectualServer/wiki)
+
 ## Misc
 * [Filters](https://github.com/Sauilitired/IntellectualServer/wiki/filters)
 * [Middleware](https://github.com/Sauilitired/IntellectualServer/wiki/middleware)

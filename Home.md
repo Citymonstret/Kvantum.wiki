@@ -1,8 +1,18 @@
 # Welcome to our wiki!
 
-IntellectualServer is our own handcrafted webserver, written entirely in Java. It is not meant to replace your traditional webserver (such as Nginx), but can be used on its own - If you so desire. We initially created this piece of software, as we needed a simple way to use java to create dynamic content. We found this usable in more situtations than the one we first imagined. That lead us to continue developing the server, into what it is today.
+IntellectualServer is a web server solution written entirely in java. It can either be run as a standalone application, or be integrated into any preexisting java application. It is capable of serving both static and dynamic content, through our standard view packages or by using your own custom solutions. 
 
-IntellectualServer is made to support both static and dynamic content, with built in caching and back-end speed optimization, we are proud to present what we think is the new generation of Java web development. 
+IntellectualServer ships with many features to make your life just a tad bit simpler, such as:
+* Server-side caching
+* Middleware (request filtering)
+* Support for pretty URL formatting
+* SSL support
+* Plugin system
+* Extensive configuration options 
+* Built in account management (which also works alongside the HTTP authentication protocol)
+* Customizable views to serve everything from HTML files to PDFs
+* Server-side templating engine
+* ... and much more
 
 ## System Requirements
 ### Minimum

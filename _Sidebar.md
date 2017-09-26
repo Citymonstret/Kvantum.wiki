@@ -16,4 +16,5 @@ Files can be found in `.iserver/config`
 
 ## Development
 * [Modules](https://github.com/IntellectualSites/IntellectualServer/wiki/Modules)
+* [Hello World](https://github.com/IntellectualSites/IntellectualServer/wiki/Hello-World)
 * [Create a view](https://github.com/Sauilitired/IntellectualServer/wiki/Creating-a-view)

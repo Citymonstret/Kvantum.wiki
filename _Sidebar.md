@@ -13,4 +13,5 @@ Files can be found in `.iserver/config`
 * [Standard](https://github.com/Sauilitired/IntellectualServer/wiki/view-std.yml)
 
 ## Development
+[Modules](https://github.com/IntellectualSites/IntellectualServer/wiki/Modules)
 [Create a view](https://github.com/Sauilitired/IntellectualServer/wiki/Creating-a-view)

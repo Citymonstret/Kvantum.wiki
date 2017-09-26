@@ -1,15 +1,16 @@
-#Navigation
-##Misc
+# Navigation
+
+## Misc
 * [Filters](https://github.com/Sauilitired/IntellectualServer/wiki/filters)
 * [Middleware](https://github.com/Sauilitired/IntellectualServer/wiki/middleware)
 
-##Configuration
+## Configuration
 Files can be found in `.iserver/config`
 * [server.yml](https://github.com/Sauilitired/IntellectualServer/wiki/config-server.yml)
 * [~~views.yml~~](https://github.com/Sauilitired/IntellectualServer/wiki/config-views.yml)
 
-##Views
+## Views
 * [Standard](https://github.com/Sauilitired/IntellectualServer/wiki/view-std.yml)
 
-##Development
+## Development
 [Create a view](https://github.com/Sauilitired/IntellectualServer/wiki/Creating-a-view)

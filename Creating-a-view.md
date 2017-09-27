@@ -2,14 +2,10 @@
 Everything you need to get a view working, is to be found in the abstract class `com.intellectualsites.web.object.View`. Just extend that, and move from there. 
 
 ### Constructor
-The constructor isn't that hard to understand, it requires an un-compiled regex pattern, in the form of a String. This pattern needs to follow these rules:
-`(group_1)(group_2)(group_3)`, where the first group is the path (can be empty), the second group is the file name, and the third group is the file extension (can be empty). Just make sure to have there, even if the group is empty. Call that to the superclass, an example would be:
+The constructor takes a view pattern, these are further explained [here](https://github.com/IntellectualSites/IntellectualServer/wiki/filters)
 ```java
 public ExampleView() {
-  // Would be true for:
-  // > /cats/rule.txt
-  // > /cats/rule
-  super("\\/(cats)\\/(rule)(.txt)?");
+  super ( "(view)/[pattern])", "viewName" );
 }
 ```
 
@@ -17,10 +13,10 @@ public ExampleView() {
 There is one method that allows you to reject a view, and thus control what you accept or not. This code is called if the requested URL matches your specified regex pattern. 
 ```java
 @Override
-public boolean passes(final Mather matcher, final Request request) {
+public boolean passes(final Request request) {
   // This will only return true if the request was paired with a post
   // request, this is good for form specific views and alike.
-  return matcher.matches && request.getPostRequest() != null;
+  return request.getPostRequest() != null;
 }
 ```
 

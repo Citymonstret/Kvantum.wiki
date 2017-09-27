@@ -52,7 +52,7 @@ Server.getInstance().getViewManager().add(new ExampleView());
 ```
 
 ## Default Views
-The default views can be found in [`com.intellectualsites.web.views`](https://github.com/Sauilitired/IntellectualServer/tree/master/src/main/java/com/intellectualsites/web/views)
+The default views can be found in [`com.plotsquared.iserver.api.views`](https://github.com/IntellectualSites/IntellectualServer/tree/master/ServerAPI/src/main/java/com/plotsquared/iserver/api/views)
 
 ## Optional Interfaces
 ### IgnoreSyntax

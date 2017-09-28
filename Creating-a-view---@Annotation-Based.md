@@ -23,3 +23,5 @@ public void randomUUID(final Request request, final Response response)
     response.setContent( "<h1>" + UUID.randomUUID() + "</h1>" );
 }
 ```
+
+the `filter` string uses the format outlined in [this](https://github.com/IntellectualSites/IntellectualServer/wiki/filters) wiki page. 

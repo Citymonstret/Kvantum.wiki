@@ -72,5 +72,4 @@ public void handle(Request request, MiddlewareQueue queue)
 # Example(s)
 [**AuthenticationRequiredMiddleware**](https://github.com/IntellectualSites/IntellectualServer/blob/master/ServerAPI/src/main/java/com/plotsquared/iserver/api/views/requesthandler/AuthenticationRequiredMiddleware.java)
 
-[**DebugMiddleWare**]
-(https://github.com/IntellectualSites/IntellectualServer/blob/master/ServerAPI/src/main/java/com/plotsquared/iserver/api/views/requesthandler/DebugMiddleware.java)
+[**DebugMiddleWare**](https://github.com/IntellectualSites/IntellectualServer/blob/master/ServerAPI/src/main/java/com/plotsquared/iserver/api/views/requesthandler/DebugMiddleware.java)

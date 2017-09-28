@@ -13,6 +13,7 @@ Files can be found in `.iserver/config`
 * [Standard](https://github.com/IntellectualSites/IntellectualServer/wiki/view-std.yml)
 
 ## Development
+* [Getting Started](https://github.com/IntellectualSites/IntellectualServer/wiki/Getting-started)
 * [Modules](https://github.com/IntellectualSites/IntellectualServer/wiki/Modules)
 * [Hello World](https://github.com/IntellectualSites/IntellectualServer/wiki/Hello-World)
 * [Create a view - OOP based](https://github.com/IntellectualSites/IntellectualServer/wiki/Creating-a-view)

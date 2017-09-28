@@ -24,4 +24,4 @@ public void randomUUID(final Request request, final Response response)
 }
 ```
 
-the `filter` string uses the format outlined in [this](https://github.com/IntellectualSites/IntellectualServer/wiki/filters) wiki page. 
+The `filter` string uses the format outlined in [this](https://github.com/IntellectualSites/IntellectualServer/wiki/filters) wiki page. `cache` is a boolean that determines if the view response will be stored in the server cache. `name` is a unique name that will only be used internally. 

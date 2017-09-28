@@ -1,6 +1,6 @@
 Middleware is a class responsible for filtering out, and acting on requests, before they are handled by the appropriate views. They can be used to redirect non-authenticated users, or make sure that a requested user exists in a database.
 
-Middleware is lined up in a sort of chain, by using a special queue. If a middleware breaks the que, the request is not served by the view ( Middleware can redirect requests to other views without continuing the chain ).
+Middleware is lined up in a sort of chain, by using a special queue. If a middleware breaks the que, the request is not served by the view ( Middleware can redirect requests to other views without continuing the chain ).That means that all middleware will need to pass on a request for it to be served, and that they are meant to act independently of each other (this is especially important, as they are meant to be enabled/disabled as needed).
 
 # Creation
 You just have to extend `com.plotsquared.iserver.views.requesthandler.Middleware`

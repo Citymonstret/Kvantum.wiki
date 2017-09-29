@@ -48,7 +48,7 @@ public void handle(final Request request, final MiddlewareQueue queue)
 ```
 
 # Change response generator
-RequestHandlers has a special system called `Alternate outcomes`, which means that they can specify other methods than the ordinary handling methods. Your Middleware can tell IntellectualServer to use one of those methods.
+RequestHandlers have a special system called `Alternate outcomes`, which means that they can specify other methods than the ordinary handling methods. Your Middleware can tell IntellectualServer to use one of those methods.
 ```java
 // Inside your RequestHandler constructor
 registerAlternateOutcome( "identifier", "methodName" );

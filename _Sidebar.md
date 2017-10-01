@@ -1,6 +1,7 @@
 # Navigation
 
 * [Home](https://github.com/IntellectualSites/IntellectualServer/wiki)
+* [Crush templating engine](https://github.com/IntellectualSites/IntellectualServer/wiki/Crush-Templating-Engine)
 
 ## Configuration
 Files can be found in `.iserver/config`

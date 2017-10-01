@@ -48,7 +48,7 @@ Server.getInstance().getViewManager().add(new ExampleView());
 ```
 
 ## Default Views
-The default views can be found in [`com.github.intellectualsites.iserver.api.views`](https://github.com/IntellectualSites/IntellectualServer/tree/master/ServerAPI/src/main/java/com/github/intellectualsites/iserver/api/views
+The default views can be found in [`com.github.intellectualsites.iserver.api.views`](https://github.com/IntellectualSites/IntellectualServer/tree/master/ServerAPI/src/main/java/com/github/intellectualsites/iserver/api/views)
 
 ## Optional Interfaces
 ### IgnoreSyntax

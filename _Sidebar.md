@@ -29,3 +29,4 @@ Files can be found in `.iserver/config`
 * [Create a view - @Annotation based](https://github.com/IntellectualSites/IntellectualServer/wiki/Creating-a-view---@Annotation-Based)
 * [Middleware](https://github.com/IntellectualSites/IntellectualServer/wiki/middleware)
 * [Request to Response - Socket Lifetime](https://www.scribd.com/document/360375921/The-Lifetime-of-an-Incoming-Socket)
+* Extending Crush (Templating syntax)

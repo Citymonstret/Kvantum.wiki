@@ -3,7 +3,7 @@ Middleware is a class responsible for filtering out, and acting on requests, bef
 Middleware is lined up in a sort of chain, by using a special queue. If a middleware breaks the que, the request is not served by the view ( Middleware can redirect requests to other views without continuing the chain ).That means that all middleware will need to pass on a request for it to be served, and that they are meant to act independently of each other (this is especially important, as they are meant to be enabled/disabled as needed).
 
 # Creation
-You just have to extend [`com.plotsquared.iserver.api.views.requesthandler.Middleware`](https://github.com/IntellectualSites/IntellectualServer/blob/master/ServerAPI/src/main/java/com/plotsquared/iserver/api/views/requesthandler/Middleware.java)
+You just have to extend [`com.github.intellectualsites.iserver.api.views.requesthandler.Middleware`](https://github.com/IntellectualSites/IntellectualServer/blob/master/ServerAPI/src/main/java/com/github/intellectualsites/iserver/api/views/requesthandler/Middleware.java)
 Your class must have a public no-args constructor.
 
 ```java
@@ -70,6 +70,6 @@ public void handle(Request request, MiddlewareQueue queue)
 ```
 
 # Example(s)
-[**AuthenticationRequiredMiddleware**](https://github.com/IntellectualSites/IntellectualServer/blob/master/ServerAPI/src/main/java/com/plotsquared/iserver/api/views/requesthandler/AuthenticationRequiredMiddleware.java)
+[**AuthenticationRequiredMiddleware**](https://github.com/IntellectualSites/IntellectualServer/blob/master/ServerAPI/src/main/java/com/github/intellectualsites/iserver/api/views/requesthandler/AuthenticationRequiredMiddleware.java)
 
-[**DebugMiddleWare**](https://github.com/IntellectualSites/IntellectualServer/blob/master/ServerAPI/src/main/java/com/plotsquared/iserver/api/views/requesthandler/DebugMiddleware.java)
+[**DebugMiddleWare**](https://github.com/IntellectualSites/IntellectualServer/blob/master/ServerAPI/src/main/java/com/github/intellectualsites/iserver/api/views/requesthandler/DebugMiddleware.java)

@@ -17,7 +17,7 @@ Files can be found in `.iserver/config`
 * [CSSView](https://github.com/IntellectualSites/IntellectualServer/wiki/CSSView)
 * DownloadView
 * ImgView
-* JSView
+* [JSView](https://github.com/IntellectualSites/IntellectualServer/wiki/JSView)
 * LessView
 * [HTMLView](https://github.com/IntellectualSites/IntellectualServer/wiki/HTMLView)
 

@@ -8,6 +8,8 @@ Files can be found in `.iserver/config`
 * [Filters](https://github.com/IntellectualSites/IntellectualServer/wiki/filters)
 * [server.yml](https://github.com/IntellectualSites/IntellectualServer/wiki/config-server.yml)
 * [~~views.yml~~](https://github.com/IntellectualSites/IntellectualServer/wiki/config-views.yml)
+* socketFilters.yml
+* translations.yml
 * [SSL](https://github.com/IntellectualSites/IntellectualServer/wiki/SSL)
 
 ## Views
@@ -18,6 +20,7 @@ Files can be found in `.iserver/config`
 * [Modules](https://github.com/IntellectualSites/IntellectualServer/wiki/Modules)
 * [Hello World](https://github.com/IntellectualSites/IntellectualServer/wiki/Hello-World)
 * Plugins
+* Events
 * [Create a view - OOP based](https://github.com/IntellectualSites/IntellectualServer/wiki/Creating-a-view)
 * [Create a view - @Annotation based](https://github.com/IntellectualSites/IntellectualServer/wiki/Creating-a-view---@Annotation-Based)
 * [Middleware](https://github.com/IntellectualSites/IntellectualServer/wiki/middleware)

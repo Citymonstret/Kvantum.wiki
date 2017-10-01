@@ -4,16 +4,53 @@ This view will generate the response from files, found in a configurable folder.
 - HTML
 - CSS & LESS
 - JavaScript
+- ZIP
+- TXT
+- PDF
 
 # Handle name
 **std**
 
 # Options
-## defaultExt
-The default file extension that the server will search for. If this isn't set, it will default to `html`
+## defaultFile
+The default file the view will look for (excluding extension).
+
+**Default:** `index`
+
+**Example:**
+```yml
+defaultFile: index
+``` 
+## defaultExtension
+The default file extension that the server will search for.
+
+**Default:** `html`
+
+**Example:**
+```yml
+defaultExtension: html
+``` 
 
 ## folder
-The folder the server will look for files in. Will default to `std/`
+The folder the server will look for files in.
+
+**Default:** `std`
+
+**Example:**
+```yml
+folder: ./public
+```
+
+## excludeExtensions
+A list of file extensions that won't be served.
+
+**Default:** `empty.`
+
+**Example:**
+```yml
+excludeExtensions:
+- txt
+```
 
 # Filter Layout
 ## file
@@ -30,9 +67,13 @@ The folder the server will look for files in. Will default to `std/`
 ```yml
 views:
   std:
-    filter: <file>[extension]
+    filter: '[file][extension]'
     options:
       folder: ./public
+      defaultFile: index
+      excludeExtensions:
+      - txt
+      defaultExtension: html
     type: std
 ```
 

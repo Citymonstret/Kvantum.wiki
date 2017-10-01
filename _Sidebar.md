@@ -30,3 +30,4 @@ Files can be found in `.iserver/config`
 * [Middleware](https://github.com/IntellectualSites/IntellectualServer/wiki/middleware)
 * [Request to Response - Socket Lifetime](https://www.scribd.com/document/360375921/The-Lifetime-of-an-Incoming-Socket)
 * Extending Crush (Templating syntax)
+* ViewReturn

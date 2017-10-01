@@ -14,6 +14,12 @@ Files can be found in `.iserver/config`
 
 ## Views
 * [Standard](https://github.com/IntellectualSites/IntellectualServer/wiki/view-std.yml)
+* CSSView
+* DownloadView
+* ImgView
+* JSView
+* LessView
+* HTMLView
 
 ## Development
 * [Getting Started](https://github.com/IntellectualSites/IntellectualServer/wiki/Getting-started)

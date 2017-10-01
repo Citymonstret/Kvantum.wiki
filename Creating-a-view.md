@@ -1,5 +1,5 @@
 # Creating a view
-Everything you need to get a view working, is to be found in the abstract class `com.intellectualsites.web.object.View`. Just extend that, and move from there. 
+Everything you need to get a view working, is to be found in the abstract class `com.github.intellectualsites.iserver.api.views.View`. Just extend that, and move from there. 
 
 ### Constructor
 The constructor takes a view pattern, these are further explained [here](https://github.com/IntellectualSites/IntellectualServer/wiki/filters)
@@ -48,15 +48,15 @@ Server.getInstance().getViewManager().add(new ExampleView());
 ```
 
 ## Default Views
-The default views can be found in [`com.plotsquared.iserver.api.views`](https://github.com/IntellectualSites/IntellectualServer/tree/master/ServerAPI/src/main/java/com/plotsquared/iserver/api/views)
+The default views can be found in [`com.github.intellectualsites.iserver.api.views`](https://github.com/IntellectualSites/IntellectualServer/tree/master/ServerAPI/src/main/java/com/github/intellectualsites/iserver/api/views
 
 ## Optional Interfaces
 ### IgnoreSyntax
 Implement this interface if you want to ignore the Crush syntax:
-`com.intellectualsites.web.object.IgnoreSyntax`
+`com.github.intellectualsites.iserver.api.util.IgnoreSyntax`
 
 ### CacheApplicable
-If you want your generated responses to be cached, then implement `com.intellectualsites.web.object.CacheApplicable`. You have to implement one method:
+If you want your generated responses to be cached, then implement `com.github.intellectualsites.iserver.api.cache.CacheApplicable`. You have to implement one method:
 ```java
 @Override
 public boolean isApplicable(final Request r) {

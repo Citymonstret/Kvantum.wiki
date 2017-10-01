@@ -19,7 +19,7 @@ Files can be found in `.iserver/config`
 * ImgView
 * JSView
 * LessView
-* HTMLView
+* [HTMLView](https://github.com/IntellectualSites/IntellectualServer/wiki/HTMLView)
 
 ## Development
 * [Getting Started](https://github.com/IntellectualSites/IntellectualServer/wiki/Getting-started)

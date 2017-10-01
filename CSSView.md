@@ -8,7 +8,7 @@ This view will only serve CSS files
 ## folder
 The folder the server will look for files in.
 
-**Default:** `std`
+**Default:** `/assets/css`
 
 **Example:**
 ```yml

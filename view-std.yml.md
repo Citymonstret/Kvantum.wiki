@@ -12,24 +12,18 @@ This view will generate the response from files, found in a configurable folder.
 **std**
 
 # Options
-## defaultFile
-The default file the view will look for (excluding extension).
+## filePattern:
+The file (resolve) pattern
 
-**Default:** `index`
+**Default:** `${file}.${extension}`
 
-**Example:**
+The variable names in the file pattern **must** match the variable
+names in the view pattern.
+ 
+Example:
 ```yml
-defaultFile: index
-``` 
-## defaultExtension
-The default file extension that the server will search for.
-
-**Default:** `html`
-
-**Example:**
-```yml
-defaultExtension: html
-``` 
+filePattern: /public/${folder}/${file}.${extension}
+```
 
 ## folder
 The folder the server will look for files in.
@@ -51,29 +45,25 @@ A list of file extensions that won't be served.
 excludeExtensions:
 - txt
 ```
-
-# Filter Layout
-## file
-**Required:** true
-
-**Description:** file name
-
 ## extension
-**Required:** false
+Default file extension (same as using default value in pattern)
+**Default:** `empty.`
 
-**Description:** file extension
+** Example:**
+```yml
+extension: html
+```
 
 # Example setup
 ```yml
 views:
   std:
-    filter: '[file][extension]'
+    filter: '[file=index].[extension=html]'
     options:
+      filePattern: ${file}.${extension}
       folder: ./public
-      defaultFile: index
       excludeExtensions:
       - txt
-      defaultExtension: html
     type: std
 ```
 

@@ -20,7 +20,7 @@ The file (resolve) pattern
 The variable names in the file pattern **must** match the variable
 names in the view pattern.
  
-Example:
+**Example:**
 ```yml
 filePattern: /public/${folder}/${file}.${extension}
 ```
@@ -47,11 +47,24 @@ excludeExtensions:
 ```
 ## extension
 Default file extension (same as using default value in pattern)
+
 **Default:** `empty.`
 
-** Example:**
+**Example:**
 ```yml
 extension: html
+```
+
+## extensionRewrite
+This option allows requests to a certain file extension to be mapped to another extension
+when resolving the file
+
+**Default:** `empty.`
+
+**Example:**
+```yml
+extensionRewrite:
+  html: vm
 ```
 
 # Example setup

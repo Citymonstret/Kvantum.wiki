@@ -5,6 +5,7 @@
 ## Templates
 * [Apache Velocity](https://github.com/IntellectualSites/IntellectualServer/wiki/Velocity-Templates)
 * [Crush templating engine](https://github.com/IntellectualSites/IntellectualServer/wiki/Crush-Templating-Engine)
+* [JTwig](https://github.com/IntellectualSites/IntellectualServer/wiki/JTwig)
 
 ## Configuration
 Files can be found in `.iserver/config`

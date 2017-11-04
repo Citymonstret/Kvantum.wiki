@@ -12,6 +12,7 @@ IntellectualServer ships with many features to make your life just a tad bit sim
 * Built in account management (which also works alongside the HTTP authentication protocol)
 * Customizable views to serve everything from HTML files to PDFs
 * Server-side templating engine
+* Support for Apache Velocity
 * ... and much more
 
 ## System Requirements

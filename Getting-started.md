@@ -37,6 +37,6 @@ allprojects {
 Add the IntellectualServer library as a dependency:
 ```groovy
 dependencies {
-	compile 'com.github.User:Repo:Tag'
+	        compile 'com.github.IntellectualSites.IntellectualServer:Implementation:x.y.z'
 }
 ```

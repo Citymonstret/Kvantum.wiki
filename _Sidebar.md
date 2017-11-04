@@ -9,7 +9,7 @@
 ## Configuration
 Files can be found in `.iserver/config`
 * [View Patterns](https://github.com/IntellectualSites/IntellectualServer/wiki/filters)
-* [File Patterns)(https://github.com/IntellectualSites/IntellectualServer/wiki/file-patterns)
+* [File Patterns](https://github.com/IntellectualSites/IntellectualServer/wiki/file-patterns)
 * [server.yml](https://github.com/IntellectualSites/IntellectualServer/wiki/config-server.yml)
 * [~~views.yml~~](https://github.com/IntellectualSites/IntellectualServer/wiki/config-views.yml)
 * socketFilters.yml

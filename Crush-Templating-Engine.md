@@ -4,8 +4,8 @@ IntellectualServer comes with a custom templating engine, called "Crush". Provid
 ## Configure
 In `.iserver/config/server.yml` edit
 ```yml
-crush:
-   enable: true/false
+templates:
+  engine: !!com.github.intellectualsites.iserver.api.config.CoreConfig$TemplatingEngine 'CRUSH'
 ```
 
 ## Syntax

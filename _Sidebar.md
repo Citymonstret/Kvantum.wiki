@@ -1,6 +1,9 @@
 # Navigation
 
 * [Home](https://github.com/IntellectualSites/IntellectualServer/wiki)
+
+## Templates
+* [Apache Velocity](https://github.com/IntellectualSites/IntellectualServer/wiki/Velocity-Templates)
 * [Crush templating engine](https://github.com/IntellectualSites/IntellectualServer/wiki/Crush-Templating-Engine)
 
 ## Configuration

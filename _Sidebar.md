@@ -1,6 +1,7 @@
 # Navigation
 
 * [Home](https://github.com/IntellectualSites/IntellectualServer/wiki)
+* [Wiki TODO](https://github.com/IntellectualSites/IntellectualServer/wiki/wiki-todo)
 
 ## Templates
 * [Apache Velocity](https://github.com/IntellectualSites/IntellectualServer/wiki/Velocity-Templates)

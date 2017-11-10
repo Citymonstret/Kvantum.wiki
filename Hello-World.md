@@ -1,8 +1,8 @@
 # Hello... world?
 
-What would a wiki be, without a 'Hello World!' example? Rhetorical questions aside, this is how you achieve the outputting of such marvelous text in IntellectualServer:
+What would a wiki be, without a 'Hello World!' example? Rhetorical questions aside, this is how you achieve the outputting of such marvelous text in Kvantum:
 
-First you'll need to add IntellectualServer as a dependency to your project. We recommend using either Gradle or Maven, but it's entirely up to you.
+First you'll need to add Kvantum as a dependency to your project. We recommend using either Gradle or Maven, but it's entirely up to you.
 ```xml
 <repositories>
     <repository>
@@ -13,7 +13,7 @@ First you'll need to add IntellectualServer as a dependency to your project. We 
 
 <dependency>
     <groupId>com.github.IntellectualSites</groupId>
-    <artifactId>IntellectualServer</artifactId>
+    <artifactId>Kvantum</artifactId>
     <version>x.y.z</version>
 </dependency>
 ```
@@ -21,8 +21,8 @@ Then you'll need to create your own launcher class. Everything after that point 
 ```java
 package your.package;
 
-import com.github.intellectualsites.iserver.api.core.IntellectualServer;
-import com.github.intellectualsites.iserver.api.util.RequestManager;
+import com.github.intellectualsites.kvantum.api.core.Kvantum;
+import com.github.intellectualsites.kvantum.api.util.RequestManager;
 
 import java.io.File;
 import java.util.Optional;
@@ -39,7 +39,7 @@ public class HelloWorld
                 .logWrapper( new DefaultLogWrapper() )
                 .router( RequestManager.builder().build() ).build();
 
-        final Optional<IntellectualServer> serverOptional = serverContext.create();
+        final Optional<Kvantum> serverOptional = serverContext.create();
 
         if ( !serverOptional.isPresent() )
         {
@@ -48,7 +48,7 @@ public class HelloWorld
         }
         else
         {
-            final IntellectualServer server = serverOptional.get();
+            final Kvantum server = serverOptional.get();
             server.createSimpleRequestHandler( "[file]", (request, response) -> response.setContent( "Hello World!" ) );
             server.start();
         }
@@ -56,6 +56,6 @@ public class HelloWorld
 
 }
 ```
-[Link to source file](https://github.com/IntellectualSites/IntellectualServer/blob/master/examples/HelloWorld.java)
+[Link to source file](https://github.com/IntellectualSites/Kvantum/blob/master/examples/HelloWorld.java)
 
 This is just one of the methods you can use to generate a response via code. There is also an annotation-based system, and a OOP approach if that's more your style. We have tried to make the whole system as unlimited as possible, to suit every programmer and their preferred coding styles.   

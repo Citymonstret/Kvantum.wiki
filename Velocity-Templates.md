@@ -1,11 +1,11 @@
 # Templates
-IntellectualServer supports Apache Velocity templates by default.
+Kvantum supports Apache Velocity templates by default.
 
 ## Configure
-In `.iserver/config/server.yml` edit
+In `.kvantum/config/server.yml` edit
 ```yml
 templates:
-  engine: !!com.github.intellectualsites.iserver.api.config.CoreConfig$TemplatingEngine 'VELOCITY'
+  engine: !!com.github.intellectualsites.kvantum.api.config.CoreConfig$TemplatingEngine 'VELOCITY'
 ```
 
 ## Configure views

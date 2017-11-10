@@ -3,7 +3,7 @@
 ## Getting the files
 We recommend using a dependency manager, such as Maven or Gradle. We use JitPack as our maven repo. 
 
-Repo Status: [![](https://jitpack.io/v/IntellectualSites/IntellectualServer.svg)](https://jitpack.io/#IntellectualSites/IntellectualServer)
+Repo Status: [![](https://jitpack.io/v/IntellectualSites/Kvantum.svg)](https://jitpack.io/#IntellectualSites/Kvantum)
 
 ### Maven
 Add JitPack to your repository list:
@@ -15,11 +15,11 @@ Add JitPack to your repository list:
     </repository>
 </repositories>
 ```
-Add the IntellectualServer library as a dependency:
+Add the Kvantum library as a dependency:
 ```xml
 <dependency>
     <groupId>com.github.IntellectualSites</groupId>
-    <artifactId>IntellectualServer</artifactId>
+    <artifactId>Kvantum</artifactId>
     <version>x.y.z</version>
 </dependency>
 ``` 
@@ -34,9 +34,9 @@ allprojects {
 	}
 }
 ```
-Add the IntellectualServer library as a dependency:
+Add the Kvantum library as a dependency:
 ```groovy
 dependencies {
-   compile 'com.github.IntellectualSites.IntellectualServer:Implementation:x.y.z'
+   compile 'com.github.IntellectualSites.Kvantum:Implementation:x.y.z'
 }
 ```

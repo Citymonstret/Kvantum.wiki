@@ -1,8 +1,8 @@
 # Welcome to our wiki!
 
-IntellectualServer is a web server solution written entirely in java. It can either be run as a standalone application, or be integrated into any preexisting java application. It is capable of serving both static and dynamic content, through our standard view packages or by using your own custom solutions. 
+Kvantum is a web server solution written entirely in java. It can either be run as a standalone application, or be integrated into any preexisting java application. It is capable of serving both static and dynamic content, through our standard view packages or by using your own custom solutions. 
 
-IntellectualServer ships with many features to make your life just a tad bit simpler, such as:
+Kvantum ships with many features to make your life just a tad bit simpler, such as:
 * Server-side caching
 * Middleware (request filtering)
 * Support for pretty URL formatting

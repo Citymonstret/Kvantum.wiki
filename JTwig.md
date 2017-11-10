@@ -1,11 +1,11 @@
 # Templates
-IntellectualServer supports JTwig templates by default.
+Kvantum supports JTwig templates by default.
 
 ## Configure
-In `.iserver/config/server.yml` edit
+In `.kvantum/config/server.yml` edit
 ```yml
 templates:
-  engine: !!com.github.intellectualsites.iserver.api.config.CoreConfig$TemplatingEngine 'JTwig'
+  engine: !!com.github.intellectualsites.kvantum.api.config.CoreConfig$TemplatingEngine 'JTwig'
 ```
 
 ## Configure views

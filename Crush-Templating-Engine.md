@@ -1,11 +1,11 @@
 # Templates
-IntellectualServer comes with a custom templating engine, called "Crush". Provided it is enabled, it will be able to act on any text based view/file, before it is sent to the user. 
+Kvantum comes with a custom templating engine, called "Crush". Provided it is enabled, it will be able to act on any text based view/file, before it is sent to the user. 
 
 ## Configure
-In `.iserver/config/server.yml` edit
+In `.kvantum/config/server.yml` edit
 ```yml
 templates:
-  engine: !!com.github.intellectualsites.iserver.api.config.CoreConfig$TemplatingEngine 'CRUSH'
+  engine: !!com.github.intellectualsites.kvantum.api.config.CoreConfig$TemplatingEngine 'CRUSH'
 ```
 
 ## Syntax

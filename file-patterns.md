@@ -1,5 +1,5 @@
 # File Patterns
-IntellectualServer uses file patterns to find the files requested by the standard views. 
+Kvantum uses file patterns to find the files requested by the standard views. 
 These patterns use the variables from view patterns.
 
 ## Variables

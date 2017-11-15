@@ -2,22 +2,10 @@
 
 What would a wiki be, without a 'Hello World!' example? Rhetorical questions aside, this is how you achieve the outputting of such marvelous text in Kvantum:
 
-First you'll need to add Kvantum as a dependency to your project. We recommend using either Gradle or Maven, but it's entirely up to you.
-```xml
-<repositories>
-    <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
-    </repository>
-</repositories>
+First you'll need to add Kvantum as a dependency to your project. We recommend using either Gradle or Maven, but it's entirely up to you. If you need help doing that, then you can read [Getting Started](https://github.com/IntellectualSites/Kvantum/wiki/Getting-started)
 
-<dependency>
-    <groupId>com.github.IntellectualSites</groupId>
-    <artifactId>Kvantum</artifactId>
-    <version>x.y.z</version>
-</dependency>
-```
-Then you'll need to create your own launcher class. Everything after that point depends on your needs.
+
+Secondly, you'll need to create your own launcher class. Everything after that point depends on your needs.
 ```java
 package your.package;
 

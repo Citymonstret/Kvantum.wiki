@@ -18,8 +18,8 @@ Add JitPack to your repository list:
 Add the Kvantum library as a dependency:
 ```xml
 <dependency>
-    <groupId>com.github.IntellectualSites</groupId>
-    <artifactId>Kvantum</artifactId>
+    <groupId>xyz.kvantum.Kvantum</groupId>
+    <artifactId>Implementation</artifactId>
     <version>x.y.z</version>
 </dependency>
 ``` 
@@ -37,6 +37,17 @@ allprojects {
 Add the Kvantum library as a dependency:
 ```groovy
 dependencies {
-   compile 'com.github.IntellectualSites.Kvantum:Implementation:x.y.z'
+   compile 'xyz.kvantum.Kvantum:Implementation:x.y.z'
 }
 ```
+
+### Version
+Replace `x.y.z` with the version you wish to use. You can use any commit hash, any release tag or `master-SNAPSHOT` to get the latest commit. 
+
+If you are using Gradle, and opt to use `master-SNAPSHOT` then you also need to add:
+```groovy
+configurations.all {
+    resolutionStrategy.cacheChangingModulesFor 0, 'seconds'
+}
+``` 
+to your `build.gradle`

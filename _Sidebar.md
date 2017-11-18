@@ -10,6 +10,7 @@
 
 ## Configuration
 Files can be found in `.kvantum/config`
+* [Getting Started](https://github.com/IntellectualSites/Kvantum/wiki/start)
 * [View Patterns](https://github.com/IntellectualSites/Kvantum/wiki/filters)
 * [File Patterns](https://github.com/IntellectualSites/Kvantum/wiki/file-patterns)
 * [server.yml](https://github.com/IntellectualSites/Kvantum/wiki/config-server.yml)

@@ -15,6 +15,11 @@ Kvantum ships with many features to make your life just a tad bit simpler, such 
 * Support for Apache Velocity & JTWig
 * ... and much more
 
+## Getting Started
+**If you want to run the application by itself:** See: [Getting Started](https://github.com/IntellectualSites/Kvantum/wiki/start)
+
+**If you are a developer:** See: [Getting Started](https://github.com/IntellectualSites/Kvantum/wiki/Getting-started)
+
 ## System Requirements
 ### Minimum
 - **OS:** Any OS that supports the Java virtual machine

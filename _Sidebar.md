@@ -28,6 +28,9 @@ Files can be found in `.kvantum/config`
 * LessView
 * [HTMLView](https://github.com/IntellectualSites/Kvantum/wiki/HTMLView)
 
+## /commands
+* [/generate](https://github.com/IntellectualSites/Kvantum/wiki/generate)
+
 ## Development
 * [Getting Started](https://github.com/IntellectualSites/Kvantum/wiki/Getting-started)
 * [Modules](https://github.com/IntellectualSites/Kvantum/wiki/Modules)

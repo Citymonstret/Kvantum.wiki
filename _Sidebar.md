@@ -20,6 +20,7 @@ Files can be found in `.kvantum/config`
 * [SSL](https://github.com/IntellectualSites/Kvantum/wiki/SSL)
 
 ## Views
+* View Scripting
 * [Standard](https://github.com/IntellectualSites/Kvantum/wiki/view-std.yml)
 * [CSSView](https://github.com/IntellectualSites/Kvantum/wiki/CSSView)
 * DownloadView

@@ -7,6 +7,10 @@ java -jar Implementation-all.jar
 ```
 The server will generate a bunch of files the first time you run it. You can stop the server either by typing `/stop` into the console, or by using `CTRL+C`.
 
+What do you do now, depends entirely on what kind of setup you've got. You may choose to:
+* Configure everything on your own
+* Provide a set of files and generate a configuration file
+* Make Kvantum detect your setup automatically
 
 **OUTDATED**
 If you already have a website, and a folder structure, then you can 

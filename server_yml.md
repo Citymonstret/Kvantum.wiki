@@ -29,6 +29,7 @@ Configuration options for the I/O buffers
 
 # mongodb
 Configuration options for the MongoDB driver
+
 **dbMorphia**: The database used for morphia objects (default: isites) - *string*
 
 **collectionSessions**: The collection that the sessions will be stored in (default: sessions) - *string*

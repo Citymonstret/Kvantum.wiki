@@ -13,7 +13,7 @@ Files can be found in `.kvantum/config`
 * [Getting Started](https://github.com/IntellectualSites/Kvantum/wiki/start)
 * [View Patterns](https://github.com/IntellectualSites/Kvantum/wiki/filters)
 * [File Patterns](https://github.com/IntellectualSites/Kvantum/wiki/file-patterns)
-* [server.yml](https://github.com/IntellectualSites/Kvantum/wiki/config-server.yml)
+* [server.yml](https://github.com/IntellectualSites/Kvantum/wiki/server_yml)
 * [~~views.yml~~](https://github.com/IntellectualSites/Kvantum/wiki/config-views.yml)
 * socketFilters.yml
 * translations.yml

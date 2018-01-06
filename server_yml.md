@@ -129,7 +129,7 @@ Core application settings
 
 **webAddress**: The root address of the web application running on the server (default: localhost) - *string*
 
-**enableInputThread*: - *boolean*
+**enableInputThread**: - *boolean*
 
 **enableSecrityManager**: - *boolean*
 

@@ -26,9 +26,9 @@ Kvantum ships with many features to make your life just a tad bit simpler, such 
 ### Minimum
 - **OS:** Any OS that supports the Java virtual machine
 - **RAM:** 128MB RAM allocated to the runtime
-- **Java Version:** Java 1.8+
+- **Java Version:** Java 11+
 
 ### Recommended
 - **OS:** Debian based OS (Such as Ubuntu) | Windows 7 and up
 - **RAM:** 1024MB RAM allocated to the runtime
-- **Java Version:** Java 1.8+
+- **Java Version:** Java 11+

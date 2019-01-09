@@ -45,6 +45,5 @@ Files can be found in `.kvantum/config`
 * [Create a view - OOP based](https://github.com/IntellectualSites/Kvantum/wiki/Creating-a-view)
 * [Create a view - @Annotation based](https://github.com/IntellectualSites/Kvantum/wiki/Creating-a-view---@Annotation-Based)
 * [Middleware](https://github.com/IntellectualSites/Kvantum/wiki/middleware)
-* [Request to Response - Socket Lifetime](https://www.scribd.com/document/360375921/The-Lifetime-of-an-Incoming-Socket)
 * Extending Crush (Templating syntax)
 * ViewReturn
